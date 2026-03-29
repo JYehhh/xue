@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>学 Xue — Chinese Conversation Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header>
+      <div class="wordmark">学 <span>Xue</span></div>
+      <div class="header-controls">
+        <label class="toggle-label">
+          <input type="checkbox" id="toggle-pinyin" checked />
+          <span class="toggle-track"></span>
+          Pinyin
+        </label>
+        <label class="toggle-label">
+          <input type="checkbox" id="toggle-english" />
+          <span class="toggle-track"></span>
+          English
+        </label>
+      </div>
+    </header>
+
+    <!-- Messages -->
+    <main id="messages"></main>
+
+    <!-- Input Bar -->
+    <footer>
+      <div id="transcript-preview" class="hidden">
+        <span id="transcript-text"></span>
+      </div>
+      <div class="mic-row">
+        <button id="mic-btn" title="Push to talk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="9" y="2" width="6" height="12" rx="3"/>
+            <path d="M5 10a7 7 0 0 0 14 0"/>
+            <line x1="12" y1="17" x2="12" y2="22"/>
+            <line x1="8" y1="22" x2="16" y2="22"/>
+          </svg>
+        </button>
+        <span class="mic-hint">Push to talk</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
